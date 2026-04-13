@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valter - Hub de Assistentes IA</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Verdana, Arial, sans-serif;
+    background: #F1F1F1;
+    color: #1C4678;
+}
+
+.container {
+    max-width: 420px;
+    margin: auto;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.logo {
+    width: 140px;
+}
+
+.title {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #6b7c93;
+}
+
+.section-title {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 25px 0 10px;
+    color: #8c9db1;
+}
+
+.category {
+    background: #FFFFFF;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #E0E0E0;
+    overflow: hidden;
+}
+
+.category-header {
+    padding: 14px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.category-header:hover {
+    background: #EEEEEE;
+}
+
+.arrow {
+    font-size: 12px;
+}
+
+.items {
+    display: none;
+    border-top: 1px solid #E0E0E0;
+}
+
+.item {
+    padding: 12px 14px;
+    font-size: 14px;
+    border-bottom: 1px solid #F1F1F1;
+}
+
+.item a {
+    text-decoration: none;
+    color: #1C4678;
+}
+
+.item:hover {
+    background: #F1F1F1;
+}
+
+.footer {
+    margin-top: 30px;
+    padding: 15px;
+    font-size: 12px;
+    background: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid #E0E0E0;
+    color: #6b7c93;
+}
+
+.accent {
+    height: 4px;
+    width: 100%;
+    background: #F04B3E;
+    margin-bottom: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="accent"></div>
+
+<div class="header">
+    <img src="https://www.robopac.com.br/application/modules/comum/assets/img/logo2.png" class="logo">
+    <div>
+        <div class="title">Valter</div>
+        <div class="subtitle">Fala aí que eu respondo!</div>
+    </div>
+</div>
+
+<div class="section-title">DESCRITIVOS TÉCNICOS</div>
+
+<div class="category">
+    <div class="category-header" onclick="toggle(this)">
+        Envase Rotativo (3) <span class="arrow">▼</span>
+    </div>
+    <div class="items">
+        <div class="item"><a href="https://notebooklm.google.com/notebook/10543014-cd0d-4a1f-ab88-05bd17c9d725">EXATA</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/6816379b-791a-48da-94b8-46d7a7bd65e4">ALFA Base</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/3fec0e7c-1b61-4969-9517-f67923141fcc">ALFA Aérea</a></div>
+    </div>
+</div>
+
+<div class="category">
+    <div class="category-header" onclick="toggle(this)">
+        Envase Linear (6) <span class="arrow">▼</span>
+    </div>
+    <div class="items">
+        <div class="item"><a href="https://notebooklm.google.com/notebook/5ab11f19-00b6-4049-adf2-133bd41d8d05">INOVA</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/164523ee-bb57-44a9-92df-fdac350b9fa2">VERSA</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/d59d38c4-20c5-4ce7-8228-62f4685cc614">VERSA EVO</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/81a9252c-7c61-4228-a6ea-554cb071acd4">VERSA BLOCK</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/69ea1da8-d8a0-42b8-b168-4da7d6c4a69f">OMEGA 2</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/df2347f1-75e0-48e2-9f20-6ad5fa446bea">OMEGA 4</a></div>
+    </div>
+</div>
+
+<div class="category">
+    <div class="category-header" onclick="toggle(this)">
+        Encaixotadoras (5) <span class="arrow">▼</span>
+    </div>
+    <div class="items">
+        <div class="item"><a href="https://notebooklm.google.com/notebook/55373eab-fc8e-425f-a0cc-aaadbb6156b0">CONNECTA</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/41d65111-0c48-4f10-adf3-561672ca8410">DROP COMPACTA (Carbono)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/d9fb8805-efba-4d61-9d49-6dea77051963">DROP COMPACTA (Inox)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/62391b82-e93b-4918-85aa-b726a2c17910">CASE A (Carbono)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/8df9925d-da6d-4b85-baef-02ddbca0d838">CASE A (Inox)</a></div>
+    </div>
+</div>
+
+<div class="category">
+    <div class="category-header" onclick="toggle(this)">
+        Armadoras (5) <span class="arrow">▼</span>
+    </div>
+    <div class="items">
+        <div class="item"><a href="https://notebooklm.google.com/notebook/afedc3c7-14d1-4ccf-b5ff-ca27e2b8f0fe">FORMA (Carbono)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/1f801dcd-de94-4fa0-a381-e5baf0627464">FORMA (Inox)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/917cfaf6-2e3e-4b89-8e3c-98eed7fad6be">FORMA HM (Carbono)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/46e1a4c7-dae8-4181-9daf-cfc6ab384904">FORMA HM (Inox)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/2d6c139d-3556-44e8-b057-19561ca3ac2f">FORMA HD</a></div>
+    </div>
+</div>
+
+<div class="category">
+    <div class="category-header" onclick="toggle(this)">
+        Seladoras (4) <span class="arrow">▼</span>
+    </div>
+    <div class="items">
+        <div class="item"><a href="https://notebooklm.google.com/notebook/f73cb07f-4d9c-4a18-87a0-2043f8381069">CLOSE (Carbono)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/127ca924-04d0-457a-9e13-5974f173ca58">CLOSE (Inox)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/86b91f37-a6a1-47f4-abdd-18172afc8083">CLOSE HM (Carbono)</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/28898c54-d00e-4e03-8fae-934736ceaa7d">CLOSE HM (Inox)</a></div>
+    </div>
+</div>
+
+<div class="category">
+    <div class="category-header" onclick="toggle(this)">
+        Tampadores (5) <span class="arrow">▼</span>
+    </div>
+    <div class="items">
+        <div class="item"><a href="https://notebooklm.google.com/notebook/919aea58-b5c9-4412-8d94-f72fc4f6c7ad">TORK Rotativo</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/ac01adce-4585-4f7a-bab1-fb2f2f6e1b7b">TORK Linear</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/76a06992-da62-46d3-b930-e6bba31118c8">CLORO TORK Rotativo</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/9f2eaa88-96db-4241-b678-eb20f85d16df">CLORO TORK Linear</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/2c38603d-b6ce-4677-9e07-8ea690370e23">FRIX</a></div>
+    </div>
+</div>
+
+<div class="category">
+    <div class="category-header" onclick="toggle(this)">
+        Envolvedores (2) <span class="arrow">▼</span>
+    </div>
+    <div class="items">
+        <div class="item"><a href="https://notebooklm.google.com/notebook/0005425e-246c-4e71-9e41-baa640f1d85a">HELIX 3</a></div>
+        <div class="item"><a href="https://notebooklm.google.com/notebook/a65ce53a-918f-42fd-b457-4109c9de4fee">ROTOPLAT 3000 HD</a></div>
+    </div>
+</div>
+
+<div class="category">
+    <div class="category-header" onclick="toggle(this)">
+        Paletização (1) <span class="arrow">▼</span>
+    </div>
+    <div class="items">
+        <div class="item"><a href="https://notebooklm.google.com/notebook/cba94fa0-53bb-4094-9206-163dbd984135">FORCE EVO</a></div>
+    </div>
+</div>
+
+
+
+<div class="footer">
+Este hub organiza o acesso aos assistentes por tipo de máquina, facilitando a navegação técnica e comercial.
+</div>
+
+</div>
+
+<script>
+function toggle(element) {
+    const currentItems = element.nextElementSibling;
+    const currentArrow = element.querySelector('.arrow');
+    const allItems = document.querySelectorAll('.items');
+    const allArrows = document.querySelectorAll('.arrow');
+
+    const isOpen = currentItems.style.display === "block";
+
+    allItems.forEach(items => {
+        items.style.display = "none";
+    });
+
+    allArrows.forEach(arrow => {
+        arrow.textContent = "▼";
+    });
+
+    if (!isOpen) {
+        currentItems.style.display = "block";
+        currentArrow.textContent = "▲";
+    }
+}
+</script>
+</body>
+</html>
